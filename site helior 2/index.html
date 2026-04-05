@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELIOR | Intelligence is Sexy</title>
+    <meta name="description" content="Site officiel Helior. Découvrez nos collections de vêtements modernes, dynamiques et minimalistes.">
+    <!-- Google Fonts pour la typo style Nike -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <h1 class="logo" onclick="app.navigate('home')">HELIOR</h1>
+        </div>
+        <div class="nav-menu">
+            <button class="menu-toggle" aria-label="Ouvrir le menu">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links">
+                <li onclick="app.navigate('home')" class="active">Accueil</li>
+                <li onclick="app.navigate('products')">Boutique</li>
+                <li onclick="app.navigate('models')">Modèles</li>
+                <li onclick="app.navigate('gallery')">Lookbook</li>
+                <li onclick="app.navigate('shooting')">Studio</li>
+                <li onclick="app.navigate('social')">Réseaux</li>
+                <li onclick="app.navigate('history')">L'Histoire</li>
+                <li onclick="app.navigate('brand')">Identité & DA</li>
+                <li onclick="app.navigate('partners')">Partenaires</li>
+                <li onclick="app.navigate('services')">Services & Paiement</li>
+            </ul>
+        </div>
+        <div class="nav-actions">
+            <button class="cart-btn">Panier (<span id="cart-count">0</span>)</button>
+        </div>
+    </nav>
+
+    <!-- App Container -->
+    <main id="app-content">
+        <!-- Views injected via JS -->
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h2>HELIOR</h2>
+                <p>Intelligence is Sexy</p>
+            </div>
+            <div class="footer-section">
+                <h3>Réseaux Sociaux</h3>
+                <div class="social-links">
+                    <a href="#" class="social-btn">Instagram: @helior</a>
+                    <a href="#" class="social-btn">TikTok: @helior_official</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Informations</h3>
+                <ul>
+                    <li onclick="app.navigate('services')">Livraisons & Retours</li>
+                    <li onclick="app.navigate('services')">Moyens de Paiement</li>
+                    <li>Conditions Générales</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 HELIOR. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items-container">
+                <!-- Items -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">Total: <span id="cart-total-price">0€</span></div>
+                <button class="checkout-btn">Procéder au paiement</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Modal for Gallery -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="modal-body" id="modal-body-content">
+                <!-- Modal details -->
+            </div>
+        </div>
+    </div>
+    <div id="zap-overlay"></div>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

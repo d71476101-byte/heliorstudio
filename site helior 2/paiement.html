@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement - HELIOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-transition"></div>
+    <div class="scroll-indicator"></div>
+    
+    <nav class="navbar">
+        <div class="logo">HELIOR</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="paiement.html" class="active">Panier</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section class="panier-header">
+        <h1 class="brand-name reveal">PANIER</h1>
+        <p class="section-subtitle reveal">Finalise ta commande</p>
+    </section>
+
+    <section class="panier-section">
+        <div class="panier-container">
+            <div class="panier-items" id="panierItems">
+                <div class="panier-vide reveal">
+                    <p>Votre panier est vide</p>
+                    <a href="articles.html" class="cta-btn">Continuer vos achats</a>
+                </div>
+            </div>
+
+            <div class="panier-summary reveal">
+                <h2>Récapitulatif</h2>
+                <div class="summary-line">
+                    <span>Sous-total</span>
+                    <span id="subtotal">0€</span>
+                </div>
+                <div class="summary-line">
+                    <span>Livraison</span>
+                    <span>Offerte</span>
+                </div>
+                <div class="summary-line total">
+                    <span>Total</span>
+                    <span id="total">0€</span>
+                </div>
+                
+                <div class="delivery-info">
+                    <h3>Informations de livraison</h3>
+                    <form id="deliveryForm">
+                        <input type="text" placeholder="Nom complet" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="text" placeholder="Adresse" required>
+                        <input type="text" placeholder="Code postal" required>
+                        <input type="text" placeholder="Ville" required>
+                        <input type="tel" placeholder="Téléphone" required>
+                    </form>
+                </div>
+
+                <div class="payment-section">
+                    <h3>Paiement sécurisé</h3>
+                    <p class="payment-desc">Cliquez sur le bouton ci-dessous pour finaliser votre commande via PayPal.</p>
+                    
+                    <div class="paypal-button-container">
+                        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" id="paypalForm">
+                            <input type="hidden" name="cmd" value="_cart">
+                            <input type="hidden" name="business" value="votre-email@paypal.com">
+                            <input type="hidden" name="upload" value="1">
+                            <input type="hidden" name="currency_code" value="EUR">
+                            <input type="hidden" name="return" value="">
+                            <input type="hidden" name="cancel_return" value="">
+                            <div id="paypal-items"></div>
+                            <button type="submit" class="paypal-btn" id="paypalBtn" disabled>
+                                <span class="paypal-icon">P</span>
+                                <span class="paypal-text">Payer avec PayPal</span>
+                                <span class="paypal-amount" id="paypalAmount"></span>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <p class="secure-badge">🔒 Paiement 100% sécurisé</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">HELIOR</div>
+            <p class="footer-tagline">© 2024 - L'énergie urbaine dans chaque pièce</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
